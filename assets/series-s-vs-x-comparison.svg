@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="ReVIctory v0.6.0 Series S vs Series X Measured Driving Profile">
+  <defs>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f85149"/>
+      <stop offset="50%" stop-color="#d29922"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+    <linearGradient id="winGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2ea043" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="540" rx="14" fill="#0d1117"/>
+  <rect x="0" y="0" width="960" height="4" rx="2" fill="url(#topBar)"/>
+  <rect x="0.5" y="0.5" width="959" height="539" rx="14" fill="none" stroke="#30363d"/>
+
+  <!-- Header -->
+  <text x="28" y="38" fill="#f0f6fc" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700">ReVIctory v0.6.0 — Series S vs. Series X Measured Driving Profile</text>
+  <text x="28" y="60" fill="#8b949e" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="12.5">Measured on i7-12700KF (12C/20T) · 32 GB RAM · Radeon RX 7800 XT 16 GB (RDNA 3, Adrenalin 26.6.1) · Win 11 Pro</text>
+  <rect x="756" y="22" width="176" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="844" y="39" text-anchor="middle" fill="#3fb950" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600">LOCKED: SERIES S 1080p</text>
+
+  <!-- Left Panel: Real FPS Range & Cutoff -->
+  <rect x="28" y="82" width="560" height="430" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="48" y="108" fill="#f0f6fc" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">Real Driving FPS Range (Base FPS before 2x FSR 3.1.6 Frame Gen)</text>
+  <text x="48" y="126" fill="#8b949e" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="11.5">Wider bar = min to max observed while driving · Dashed line = 17 FPS smooth / non-ghosting cutoff</text>
+
+  <!-- Scale Grid (0 to 30 FPS mapped to x=190..550, 12px per FPS) -->
+  <line x1="190" y1="145" x2="190" y2="448" stroke="#30363d" stroke-width="1"/>
+  <line x1="250" y1="145" x2="250" y2="448" stroke="#21262d" stroke-width="1"/>
+  <line x1="310" y1="145" x2="310" y2="448" stroke="#21262d" stroke-width="1"/>
+  <line x1="370" y1="145" x2="370" y2="448" stroke="#21262d" stroke-width="1"/>
+  <line x1="430" y1="145" x2="430" y2="448" stroke="#21262d" stroke-width="1"/>
+  <line x1="490" y1="145" x2="490" y2="448" stroke="#21262d" stroke-width="1"/>
+  <line x1="550" y1="145" x2="550" y2="448" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Axis Labels -->
+  <text x="190" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">0</text>
+  <text x="250" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">5</text>
+  <text x="310" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">10</text>
+  <text x="370" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">15</text>
+  <text x="430" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">20</text>
+  <text x="490" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">25</text>
+  <text x="550" y="466" text-anchor="middle" fill="#8b949e" font-family="Consolas, monospace" font-size="11">30 FPS</text>
+
+  <!-- 17 FPS Cutoff Line: 190 + 17*12 = 394 -->
+  <line x1="394" y1="140" x2="394" y2="452" stroke="#f0883e" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="342" y="476" width="104" height="22" rx="4" fill="#271b10" stroke="#f0883e" stroke-opacity="0.7"/>
+  <text x="394" y="491" text-anchor="middle" fill="#f0883e" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="600">17 FPS Cutoff</text>
+
+  <!-- Row 1: Series X 1440p Untuned (13.2 - 19.5 fps => x=348.4 to 424) -->
+  <text x="48" y="176" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600">Series X · 1440p</text>
+  <text x="48" y="192" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">Untuned · FSR Balanced</text>
+  <rect x="190" y="168" width="360" height="20" rx="4" fill="#0d1117"/>
+  <rect x="348" y="168" width="76" height="20" rx="4" fill="#f85149" fill-opacity="0.85"/>
+  <text x="432" y="182" fill="#ffa198" font-family="Consolas, monospace" font-size="11.5" font-weight="700">13.2–19.5 fps</text>
+  <text x="190" y="203" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">8k–12.8k draws · thin 22–35 ms · 80–81% VRAM (417 MB evict)</text>
+
+  <!-- Row 2: Series X 1080p Tuned (7.6 - 25.8 fps => x=281.2 to 499.6) -->
+  <text x="48" y="246" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600">Series X · 1080p</text>
+  <text x="48" y="262" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">Stripped + Tuned</text>
+  <rect x="190" y="238" width="360" height="20" rx="4" fill="#0d1117"/>
+  <rect x="281" y="238" width="219" height="20" rx="4" fill="#d29922" fill-opacity="0.85"/>
+  <circle cx="281" cy="248" r="4" fill="#f85149"/>
+  <text x="506" y="252" fill="#e3b341" font-family="Consolas, monospace" font-size="11.5" font-weight="700">7.6–25.8</text>
+  <text x="190" y="273" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">CPU/world spike 131–271 ms · 664–1,052 MB evict · audio blip</text>
+
+  <!-- Row 3: Series S + GI=2 / Lighting=2 (15.6 fps => x=377.2) -->
+  <text x="48" y="316" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="600">Series S · GI=2</text>
+  <text x="48" y="332" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">Lighting=2 · Refl=1</text>
+  <rect x="190" y="308" width="360" height="20" rx="4" fill="#0d1117"/>
+  <rect x="355" y="308" width="38" height="20" rx="4" fill="#bc8cff" fill-opacity="0.85"/>
+  <text x="401" y="322" fill="#d2a8ff" font-family="Consolas, monospace" font-size="11.5" font-weight="700">~15.6 fps</text>
+  <text x="190" y="343" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="10.5">tex 5.54 GB · prep 31.7 ms · heavy FSR 3.1.6 FG ghosting</text>
+
+  <!-- Row 4: Final Series S (17.4 - 24.5 fps => x=398.8 to 484) -->
+  <rect x="38" y="364" width="540" height="72" rx="8" fill="url(#winGlow)" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="48" y="388" fill="#3fb950" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700">Final Series S ★</text>
+  <text x="48" y="405" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="10.5">1080p FSR 4 Quality</text>
+  <rect x="190" y="378" width="360" height="22" rx="4" fill="#0d1117"/>
+  <rect x="399" y="378" width="85" height="22" rx="4" fill="#3fb950"/>
+  <text x="491" y="393" fill="#3fb950" font-family="Consolas, monospace" font-size="11.5" font-weight="700">17.4–24.5</text>
+  <text x="190" y="418" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="10.5">35–49 FPS w/ FG · 55–70% VRAM (buf 2.52 GB) · 0 freezes · 0 ghosting</text>
+
+  <!-- Right Panel: Why We Stopped Here -->
+  <rect x="606" y="82" width="326" height="430" rx="10" fill="#161b22" stroke="#30363d"/>
+  <text x="624" y="108" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="14.5" font-weight="700">The 3 Hard Walls on This Hardware</text>
+  <text x="624" y="126" fill="#8b949e" font-family="Segoe UI, sans-serif" font-size="11.5">Why these exact settings hit the sweet spot</text>
+
+  <!-- Card 1: CPU / World Wall -->
+  <rect x="624" y="146" width="290" height="106" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="640" cy="166" r="5" fill="#f85149"/>
+  <text x="652" y="170" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">1. CPU &amp; World-Budget Wall</text>
+  <text x="636" y="191" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">Series X world density spikes driving</text>
+  <text x="636" y="207" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">to 7.6 fps (131 ms) even at 56% VRAM.</text>
+  <text x="636" y="232" fill="#3fb950" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Fix: Series S + THIN_SPLIT=1 + thin=6</text>
+
+  <!-- Card 2: VRAM Eviction Wall -->
+  <rect x="624" y="266" width="290" height="106" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="640" cy="286" r="5" fill="#d29922"/>
+  <text x="652" y="290" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">2. VRAM Eviction Wall (&gt;75%)</text>
+  <text x="636" y="311" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">Default BAR/window size held 4.06 GB</text>
+  <text x="636" y="327" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">in buf, causing 379–1,052 MB evictions.</text>
+  <text x="636" y="352" fill="#3fb950" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Fix: CARD_WINDOWS=1536 (buf → 2.52 GB)</text>
+
+  <!-- Card 3: Streaming & Ghosting -->
+  <rect x="624" y="386" width="290" height="110" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <circle cx="640" cy="406" r="5" fill="#3fb950"/>
+  <text x="652" y="410" fill="#f0f6fc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="700">3. Streaming &amp; Ghosting Cutoff</text>
+  <text x="636" y="431" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">BCPACK_FAST_BC7=1 cut max dstorage</text>
+  <text x="636" y="447" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">request from 105–205 ms → 47–110 ms.</text>
+  <text x="636" y="463" fill="#c9d1d9" font-family="Segoe UI, sans-serif" font-size="11">Keeping GI/Lighting=1 prevents FG smear.</text>
+  <text x="636" y="483" fill="#3fb950" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Fix: texture=2, terrain=1 (0 ghosting)</text>
+</svg>

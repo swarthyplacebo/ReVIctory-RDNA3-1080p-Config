@@ -1,0 +1,13 @@
+hud_shown=1
+dof=0
+vignette=0
+dlss5_scale=0
+dlss5_mode=async
+dlss5_preset=0
+dlss5_style=0
+dlss5_strength=1.00
+dlss5_follow_motion=1
+fsr_profile=quality
+fsr_version=4
+fsr_framegen=1
+frame_interval_ms=33.333
